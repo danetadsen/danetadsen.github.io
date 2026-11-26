@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hermes-vault-sync</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 680px;
+         margin: 4rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.6rem; }
+  .muted { color: #666; }
+  a { color: #0b5cad; }
+</style>
+</head>
+<body>
+  <h1>hermes-vault-sync</h1>
+  <p class="muted">A personal utility by Dane Tadsen &mdash; <a href="mailto:tadashitadsen@gmail.com">tadashitadsen@gmail.com</a></p>
+
+  <h2>What it does</h2>
+  <p><strong>hermes-vault-sync</strong> is a private, single-user tool that keeps the owner's own
+  Obsidian notes vault in sync between his personal computers using the Google&nbsp;Drive API
+  (via the open-source <a href="https://rclone.org">rclone</a> bisync engine). It runs
+  continuously on a home server that the owner controls.</p>
+
+  <h2>Who uses it</h2>
+  <p>Only one person: the owner of this website and of the Google account that authorized the
+  app. There is no public access, no sign-up, and no other user of this application.</p>
+
+  <h2>Google data it accesses</h2>
+  <p>It accesses only files inside the single Google Drive folder that the owner explicitly
+  selected and authorized at the OAuth consent screen. It uses the full Drive scope for that
+  folder's sync needs (read, write, move, delete of its own synced files) and nothing else.</p>
+
+  <p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
